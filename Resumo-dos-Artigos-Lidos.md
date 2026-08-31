@@ -54,4 +54,6 @@ Objetivo: Avaliar o impacto da centralização de dados no fluxo de caixa e no p
 
 Contribuição ao Projeto: Fundamenta a necessidade de integração em tempo real entre vendas realizadas e a reposição de estoque.
 
+<img width="1600" height="1365" alt="image" src="https://github.com/user-attachments/assets/69b5dfa6-78a1-4b4c-90de-8e1bcff121ce" />
+
 
