@@ -4,7 +4,7 @@ A Viabilidade Operacional baseia-se no conhecimento necessário para a construç
 ### Ferramentas Utilizadas no Projeto
 
 | Tecnologias | Conhecimento Necessário | Papel no projeto |
-| :--- | :--- | :--- |
+| :----- | :--- | :--- |
 | **PHP 8.3+** | Saber como planejar e executar as demandas do projeto utilizando da linguagem de programação para o desenvolvimento do programa, por meio da interpretação, lógica e conhecimento. Ter experiência prévia em programação e áreas correlatas da tecnologia.  | Linguagem Principal |
 | **Laravel 11.x / 12.x** | Tecnologias | Framework Backend |
 | **MySQL** | Tecnologias | Banco de Dados Relacional |
