@@ -54,7 +54,7 @@ Objetivo: Avaliar o impacto da centralização de dados no fluxo de caixa e no p
 
 Contribuição ao Projeto: Fundamenta a necessidade de integração em tempo real entre vendas realizadas e a reposição de estoque.
 
-E por fim, segue o gráfico com base nos artigos listado acima: 
+#E por fim, segue o gráfico com base nos artigos listado acima: 
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/25d05ef2-85bb-4212-a69e-215ccc99a915" width="600" alt="Gráfico de Adoção do Laravel">
