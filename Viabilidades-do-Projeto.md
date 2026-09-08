@@ -58,9 +58,9 @@ Estudo de viabilidade econômica e financeira para o desenvolvimento de um proje
 | **Encargos e Benefícios** | INSS (Pró-labore), plano de saúde básico e ajuda de custo para internet/home office (R$ 500/sócio) | R$ 6.200,00 / mês | R$ 186.000,00 |
 | **Serviços Operacionais e Legais** | Contabilidade especializada, assessoria jurídica (contratos) e conta bancária PJ | R$ 2.000,00 / mês | R$ 60.000,00 |
 | **Infraestrutura Cloud & Servidores** | AWS / Google Cloud (Servidores de dev/prod, banco de dados, storage e CDN) | R$ 1.500,00 / mês | R$ 45.000,00 |
-| **Licenças de Software & Ferramentas** | GitHub Team, Figma, Jira/Notion, Google Workspace, Claude, IDEs e domínios | R$ 66,67 / mês | R$ 2.000,00 |
+| **Licenças de Software & Ferramentas** | GitHub Team, Figma, Jira/Notion, Google Workspace, Claude, IDEs e domínios | R$ 2.000,00 / mês | R$ 60.000,00 |
 | **Despesas de Escritório / Eventuais** | Coworking sob demanda (reuniões com cliente) + reserva para imprevistos | R$ 800,00 / mês | R$ 24.000,00 |
-| **Subtotal dos Custos Operacionais** | **Soma de todos os custos diretos e indiretos** | — | **R$ 2.177.000,00** |
+| **Subtotal dos Custos Operacionais** | **Soma de todos os custos diretos e indiretos** | — | **R$ 2.235.000,00** |
 
 ---
 
@@ -69,20 +69,20 @@ Estudo de viabilidade econômica e financeira para o desenvolvimento de um proje
 Para determinar o valor total a ser cobrado do cliente, adiciona-se a margem de lucro e calcula-se a incidência de impostos sobre a receita bruta (aplicando os 8% "por dentro"):
 
 ```text
-1. Subtotal de Custos Operacionais:    R$ 2.177.000,00
-2. Margem de Lucro (20%):              R$   435.400,00
+1. Subtotal de Custos Operacionais:    R$ 2.235.000,00
+2. Margem de Lucro (20%):              R$   447.000,00
 ------------------------------------------------------
-3. Subtotal antes dos Impostos:        R$ 2.612.400,00
-4. Impostos (Simples Nacional ~8%):    R$   227.165,22
+3. Subtotal antes dos Impostos:        R$ 2.682.000,00
+4. Impostos (Simples Nacional ~8%):    R$   233.217,39
 ------------------------------------------------------
-VALOR TOTAL DO CONTRATO:               R$ 2.839.565,22
+VALOR TOTAL DO CONTRATO:               R$ 2.915.217,39
 ```
 
 ---
 
 ## 4. Resumo Financeiro Executivo
 
-* **Valor Total do Contrato:** `R$ 2.839.565,22`
-* **Mensalidade Média do Cliente:** `R$ 94.652,17 / mês`
-* **Custo Operacional Mensal Médio:** `R$ 72.566,67 / mês` *(Subtotal de Custos / 30 meses)*
-* **Custo Médio por Sócio:** `R$ 15.775,36 / mês` *(Mensalidade média dividida pelos 6 sócios)*
+* **Valor Total do Contrato:** `R$ 2.915.217,39`
+* **Mensalidade Média do Cliente:** `R$ 97.173,91 / mês`
+* **Custo Operacional Mensal Médio:** `R$ 74.500,00 / mês` *(Subtotal de Custos / 30 meses)*
+* **Custo Médio por Sócio:** `R$ 16.195,65 / mês` *(Mensalidade média dividida pelos 6 sócios)*
