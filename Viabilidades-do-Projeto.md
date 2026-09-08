@@ -47,49 +47,42 @@ Estudo de viabilidade econômica e financeira para o desenvolvimento de um proje
 
 ---
 
-## 2. Detalhamento dos Custos (30 Meses)
-
-| Categoria | Descrição / Itens Incluídos | Custo Mensal / Pontual | Custo Total (30 Meses) |
-| :--- | :--- | :--- | :--- |
-| **Investimento Inicial (CAPEX)** | 6 Laptops de alta performance (R$ 6.000/un) + Periféricos/Monitores | Pontual (Mês 1) | R$ 42.000,00 |
-| **Folha de Pagamento (Sócios)** | Pro-labore de R$ 3.500,00/mês × 6 sócios | R$ 21.000,00 / mês | R$ 630.000,00 |
-| **Encargos e Benefícios** | INSS (Pró-labore), plano de saúde básico e ajuda de custo para internet/home office (R$ 500/sócio) | R$ 6.200,00 / mês | R$ 186.000,00 |
-| **Serviços Operacionais e Legais** | Contabilidade especializada, assessoria jurídica (contratos) e conta bancária PJ | R$ 1.200,00 / mês | R$ 36.000,00 |
-| **Infraestrutura Cloud & Servidores** | AWS / Google Cloud (Servidores de dev/prod, banco de dados, storage e CDN) | R$ 1.500,00 / mês | R$ 45.000,00 |
-| **Licenças de Software & Ferramentas** | GitHub Team, Figma, Jira/Notion, Google Workspace, IDEs e domínios | R$ 800,00 / mês | R$ 24.000,00 |
-| **Despesas de Escritório / Eventuais** | Coworking sob demanda (reuniões com cliente) + reserva para imprevistos | R$ 800,00 / mês | R$ 24.000,00 |
-| **Subtotal dos Custos Operacionais** | **Soma de todos os custos diretos e indiretos** | — | **R$ 987.000,00** |
-
----
-
-markdown_content = """# Detalhamento Financeiro do Projeto
+# Detalhamento Financeiro do Projeto
 
 ## 2. Detalhamento dos Custos (30 Meses)
 
 | Categoria | Descrição / Itens Incluídos | Custo Mensal / Pontual | Custo Total (30 Meses) |
 | :--- | :--- | :--- | :--- |
-| **Investimento Inicial (CAPEX)** | 6 Laptops de alta performance (R$ 10.000/un) + Periféricos/Monitores | Pontual (Mês 1) | R$ 66.000,00* |
+| **Investimento Inicial (CAPEX)** | 6 Laptops de alta performance (R$ 10.000/un) | Pontual (Mês 1) | R$ 60.000,00 |
 | **Folha de Pagamento (Sócios)** | Pro-labore de R$ 10.000,00/mês × 6 sócios | R$ 60.000,00 / mês | R$ 1.800.000,00 |
 | **Encargos e Benefícios** | INSS (Pró-labore), plano de saúde básico e ajuda de custo para internet/home office (R$ 500/sócio) | R$ 6.200,00 / mês | R$ 186.000,00 |
 | **Serviços Operacionais e Legais** | Contabilidade especializada, assessoria jurídica (contratos) e conta bancária PJ | R$ 2.000,00 / mês | R$ 60.000,00 |
 | **Infraestrutura Cloud & Servidores** | AWS / Google Cloud (Servidores de dev/prod, banco de dados, storage e CDN) | R$ 1.500,00 / mês | R$ 45.000,00 |
-| **Licenças de Software & Ferramentas** | GitHub Team, Figma, Jira/Notion, Google Workspace, Claude, IDEs e domínios | R$ 2.000,00 / mês | R$ 60.000,00 |
+| **Licenças de Software & Ferramentas** | GitHub Team, Figma, Jira/Notion, Google Workspace, Claude, IDEs e domínios | R$ 66,67 / mês | R$ 2.000,00 |
 | **Despesas de Escritório / Eventuais** | Coworking sob demanda (reuniões com cliente) + reserva para imprevistos | R$ 800,00 / mês | R$ 24.000,00 |
-| **Subtotal dos Custos Operacionais** | **Soma de todos os custos diretos e indiretos** | — | **R$ 2.241.000,00** |
-
-*(Nota: O valor do CAPEX manteve a proporção de R$ 6.000 para periféricos/monitores do cálculo original + os R$ 60.000 dos 6 laptops novos)*
+| **Subtotal dos Custos Operacionais** | **Soma de todos os custos diretos e indiretos** | — | **R$ 2.177.000,00** |
 
 ---
 
 ## 3. Formação do Preço Final do Software
 
-Para determinar o valor total a ser cobrado do cliente, adiciona-se a margem de lucro e calcula-se a incidência de impostos sobre a receita bruta (Cálculo do markup para garantir os 8% de imposto por dentro):
+Para determinar o valor total a ser cobrado do cliente, adiciona-se a margem de lucro e calcula-se a incidência de impostos sobre a receita bruta (aplicando os 8% "por dentro"):
 
 ```text
-1. Subtotal de Custos Operacionais:    R$ 2.241.000,00
-2. Margem de Lucro (20%):              R$   448.200,00
+1. Subtotal de Custos Operacionais:    R$ 2.177.000,00
+2. Margem de Lucro (20%):              R$   435.400,00
 ------------------------------------------------------
-3. Subtotal antes dos Impostos:        R$ 2.689.200,00
-4. Impostos (Simples Nacional ~8%):    R$   233.843,48
+3. Subtotal antes dos Impostos:        R$ 2.612.400,00
+4. Impostos (Simples Nacional ~8%):    R$   227.165,22
 ------------------------------------------------------
-VALOR TOTAL DO CONTRATO:               R$ 2.923.043,48
+VALOR TOTAL DO CONTRATO:               R$ 2.839.565,22
+```
+
+---
+
+## 4. Resumo Financeiro Executivo
+
+* **Valor Total do Contrato:** `R$ 2.839.565,22`
+* **Mensalidade Média do Cliente:** `R$ 94.652,17 / mês`
+* **Custo Operacional Mensal Médio:** `R$ 72.566,67 / mês` *(Subtotal de Custos / 30 meses)*
+* **Custo Médio por Sócio:** `R$ 15.775,36 / mês` *(Mensalidade média dividida pelos 6 sócios)*
