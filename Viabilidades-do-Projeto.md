@@ -62,25 +62,34 @@ Estudo de viabilidade econômica e financeira para o desenvolvimento de um proje
 
 ---
 
-## 3. Formação do Preço Final do Software
+markdown_content = """# Detalhamento Financeiro do Projeto
 
-Para determinar o valor total a ser cobrado do cliente, adiciona-se a margem de lucro e calcula-se a incidência de impostos sobre a receita bruta:
+## 2. Detalhamento dos Custos (30 Meses)
 
-```text
-1. Subtotal de Custos Operacionais:   R$   987.000,00
-2. Margem de Lucro (20%):              R$   197.400,00
-------------------------------------------------------
-3. Subtotal antes dos Impostos:        R$ 1.184.400,00
-4. Impostos (Simples Nacional ~8%):    R$   102.991,30
-------------------------------------------------------
-VALOR TOTAL DO CONTRATO:               R$ 1.287.391,30
-```
+| Categoria | Descrição / Itens Incluídos | Custo Mensal / Pontual | Custo Total (30 Meses) |
+| :--- | :--- | :--- | :--- |
+| **Investimento Inicial (CAPEX)** | 6 Laptops de alta performance (R$ 10.000/un) + Periféricos/Monitores | Pontual (Mês 1) | R$ 66.000,00* |
+| **Folha de Pagamento (Sócios)** | Pro-labore de R$ 10.000,00/mês × 6 sócios | R$ 60.000,00 / mês | R$ 1.800.000,00 |
+| **Encargos e Benefícios** | INSS (Pró-labore), plano de saúde básico e ajuda de custo para internet/home office (R$ 500/sócio) | R$ 6.200,00 / mês | R$ 186.000,00 |
+| **Serviços Operacionais e Legais** | Contabilidade especializada, assessoria jurídica (contratos) e conta bancária PJ | R$ 2.000,00 / mês | R$ 60.000,00 |
+| **Infraestrutura Cloud & Servidores** | AWS / Google Cloud (Servidores de dev/prod, banco de dados, storage e CDN) | R$ 1.500,00 / mês | R$ 45.000,00 |
+| **Licenças de Software & Ferramentas** | GitHub Team, Figma, Jira/Notion, Google Workspace, Claude, IDEs e domínios | R$ 2.000,00 / mês | R$ 60.000,00 |
+| **Despesas de Escritório / Eventuais** | Coworking sob demanda (reuniões com cliente) + reserva para imprevistos | R$ 800,00 / mês | R$ 24.000,00 |
+| **Subtotal dos Custos Operacionais** | **Soma de todos os custos diretos e indiretos** | — | **R$ 2.241.000,00** |
+
+*(Nota: O valor do CAPEX manteve a proporção de R$ 6.000 para periféricos/monitores do cálculo original + os R$ 60.000 dos 6 laptops novos)*
 
 ---
 
-## 4. Resumo Financeiro Executivo
+## 3. Formação do Preço Final do Software
 
-* **Valor Total do Contrato:** `R$ 1.287.391,30`
-* **Mensalidade Média do Cliente:** `R$ 42.913,04 / mês`
-* **Custo Operacional Mensal Médio:** `R$ 32.900,00 / mês`
-* **Custo Médio por Sócio:** `R$ 7.152,17 / mês` *(inclui pró-labore, impostos, licenças e infraestrutura)*
+Para determinar o valor total a ser cobrado do cliente, adiciona-se a margem de lucro e calcula-se a incidência de impostos sobre a receita bruta (Cálculo do markup para garantir os 8% de imposto por dentro):
+
+```text
+1. Subtotal de Custos Operacionais:    R$ 2.241.000,00
+2. Margem de Lucro (20%):              R$   448.200,00
+------------------------------------------------------
+3. Subtotal antes dos Impostos:        R$ 2.689.200,00
+4. Impostos (Simples Nacional ~8%):    R$   233.843,48
+------------------------------------------------------
+VALOR TOTAL DO CONTRATO:               R$ 2.923.043,48
