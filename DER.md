@@ -6,13 +6,8 @@ Documentação do modelo entidade-relacionamento do sistema, cobrindo os módulo
 
 ## Diagrama
 
-<!--
 <img width="6461" height="8192" alt="DER" src="https://github.com/user-attachments/assets/a0a57333-da75-4991-91ae-3dfe09d30b85" />
 
-  ![DER do sistema](./imagens/der-erp-fatec.png)
--->
-
-*(espaço reservado para a imagem do DER)*
 
 ## Notação
 
