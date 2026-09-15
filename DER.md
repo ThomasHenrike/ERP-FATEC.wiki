@@ -6,6 +6,7 @@ Documentação do modelo entidade-relacionamento do sistema, cobrindo os módulo
 
 ## Diagrama
 
+```mermaid
 erDiagram
     TENANTS ||--o{ TENANT_USER : possui
     USERS ||--o{ TENANT_USER : vincula
