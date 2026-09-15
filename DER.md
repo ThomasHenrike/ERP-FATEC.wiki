@@ -4,6 +4,12 @@ Documentação do modelo entidade-relacionamento do sistema, cobrindo os módulo
 **Cadastros**, **Estoque** e **Vendas**. Reconstruído a partir das migrations do projeto
 (Laravel + nwidart-modules).
 
+# Modelo de Dados — ERP-FATEC
+
+Documentação do modelo entidade-relacionamento do sistema, cobrindo os módulos **Core**,
+**Cadastros**, **Estoque** e **Vendas**. Reconstruído a partir das migrations do projeto
+(Laravel + nwidart-modules).
+
 ## Diagrama
 
 ```mermaid
@@ -12,7 +18,7 @@ erDiagram
     USERS ||--o{ TENANT_USER : vincula
     TENANTS ||--o{ TENANT_MODULES : configura
     TENANTS ||--o{ EMPLOYEES : emprega
-    USERS |o--o| EMPLOYEES : "é (opcional)"
+    USERS |o--o| EMPLOYEES : "e (opcional)"
     TENANTS ||--o{ SUPPLIERS : cadastra
     TENANTS ||--o{ CATEGORIES : organiza
     CATEGORIES |o--o{ CATEGORIES : "subcategoria de"
@@ -63,7 +69,7 @@ erDiagram
         tinyint billing_due_day
         decimal billing_amount
         int max_users
-        text "... +25 campos de config"
+        text config_extra "+25 campos de config"
     }
 
     USERS {
@@ -259,7 +265,7 @@ erDiagram
         date due_date
         string status
     }
-
+```
 
 ## Notação
 
