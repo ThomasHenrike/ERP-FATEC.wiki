@@ -6,7 +6,258 @@ Documentação do modelo entidade-relacionamento do sistema, cobrindo os módulo
 
 ## Diagrama
 
-<img width="6461" height="8192" alt="DER" src="https://github.com/user-attachments/assets/a0a57333-da75-4991-91ae-3dfe09d30b85" />
+erDiagram
+    TENANTS ||--o{ TENANT_USER : possui
+    USERS ||--o{ TENANT_USER : vincula
+    TENANTS ||--o{ TENANT_MODULES : configura
+    TENANTS ||--o{ EMPLOYEES : emprega
+    USERS |o--o| EMPLOYEES : "é (opcional)"
+    TENANTS ||--o{ SUPPLIERS : cadastra
+    TENANTS ||--o{ CATEGORIES : organiza
+    CATEGORIES |o--o{ CATEGORIES : "subcategoria de"
+    TENANTS ||--o{ PRODUCTS : possui
+    CATEGORIES |o--o{ PRODUCTS : classifica
+    SUPPLIERS |o--o{ PRODUCTS : fornece
+    TENANTS ||--o{ STOCK_MOVEMENTS : registra
+    PRODUCTS ||--o{ STOCK_MOVEMENTS : movimenta
+    USERS |o--o{ STOCK_MOVEMENTS : realiza
+    TENANTS ||--o{ SUPPLIER_PRODUCTS : mapeia
+    PRODUCTS ||--o{ SUPPLIER_PRODUCTS : corresponde
+    TENANTS ||--o{ CUSTOMERS : cadastra
+    TENANTS ||--o{ SALES : realiza
+    USERS ||--o{ SALES : opera
+    EMPLOYEES |o--o{ SALES : vende
+    CASH_SHIFTS |o--o{ SALES : "ocorre em"
+    CUSTOMERS |o--o{ SALES : compra
+    SALES ||--o{ SALE_ITEMS : contem
+    PRODUCTS ||--o{ SALE_ITEMS : "e vendido em"
+    SALES ||--o{ SALE_PAYMENTS : "e pago por"
+    TENANTS ||--o{ CASH_SHIFTS : abre
+    USERS ||--o{ CASH_SHIFTS : opera
+    CASH_SHIFTS ||--o{ CASH_MOVEMENTS : registra
+    USERS ||--o{ CASH_MOVEMENTS : autoriza
+    TENANTS ||--o{ CUSTOMER_RECEIVABLES : controla
+    CUSTOMERS ||--o{ CUSTOMER_RECEIVABLES : deve
+    SALES ||--o{ CUSTOMER_RECEIVABLES : gera
+
+    TENANTS {
+        bigint id PK
+        uuid uuid UK
+        string name
+        string trade_name
+        string document UK
+        string state_registration
+        string email
+        string phone
+        string street
+        string city
+        string state
+        string ibge_city_code
+        string logo_path
+        string primary_color
+        boolean is_active
+        tinyint crt
+        string sefaz_environment
+        decimal max_discount_percentage
+        tinyint billing_due_day
+        decimal billing_amount
+        int max_users
+        text "... +25 campos de config"
+    }
+
+    USERS {
+        bigint id PK
+        string name
+        string email UK
+        timestamp email_verified_at
+        string password
+    }
+
+    TENANT_USER {
+        bigint id PK
+        bigint tenant_id FK
+        bigint user_id FK
+        string role
+        boolean is_active
+    }
+
+    TENANT_MODULES {
+        bigint id PK
+        bigint tenant_id FK
+        string module
+        boolean is_enabled
+    }
+
+    EMPLOYEES {
+        bigint id PK
+        bigint tenant_id FK
+        bigint user_id FK
+        string name
+        string document
+        string role
+        decimal commission_percentage
+        date hire_date
+        boolean is_active
+    }
+
+    SUPPLIERS {
+        bigint id PK
+        bigint tenant_id FK
+        string name
+        string trade_name
+        string document
+        string contact_name
+        string city
+        string state
+        boolean is_active
+    }
+
+    CATEGORIES {
+        bigint id PK
+        bigint tenant_id FK
+        bigint parent_id FK
+        string name
+        string slug
+        boolean is_active
+    }
+
+    PRODUCTS {
+        bigint id PK
+        bigint tenant_id FK
+        bigint category_id FK
+        bigint supplier_id FK
+        bigint code
+        string name
+        string brand
+        string sku
+        string barcode
+        string unit
+        decimal cost_price
+        decimal price_retail
+        decimal price_resale
+        decimal price_wholesale
+        decimal min_stock
+        decimal current_stock
+        string location
+        int warranty_months
+        string ncm
+        string cfop_default
+        string csosn
+        decimal icms_rate
+        boolean is_active
+    }
+
+    STOCK_MOVEMENTS {
+        bigint id PK
+        bigint tenant_id FK
+        bigint product_id FK
+        bigint user_id FK
+        string type
+        decimal quantity
+        decimal unit_price
+        decimal previous_stock
+        decimal current_stock
+        string reference_type
+        bigint reference_id
+    }
+
+    SUPPLIER_PRODUCTS {
+        bigint id PK
+        bigint tenant_id FK
+        bigint product_id FK
+        string supplier_cnpj
+        string supplier_product_code
+    }
+
+    CUSTOMERS {
+        bigint id PK
+        bigint tenant_id FK
+        string name
+        string trade_name
+        string person_type
+        string document
+        string email
+        string phone
+        decimal credit_limit
+        string default_price_table
+        string city
+        string state
+        string ibge_city_code
+        boolean is_active
+    }
+
+    SALES {
+        bigint id PK
+        bigint tenant_id FK
+        bigint code UK
+        bigint user_id FK
+        bigint seller_id FK
+        bigint cash_shift_id FK
+        bigint customer_id
+        string status
+        string price_table
+        decimal subtotal
+        decimal discount_amount
+        decimal total_amount
+        string payment_method
+        text notes
+    }
+
+    SALE_ITEMS {
+        bigint id PK
+        bigint tenant_id FK
+        bigint sale_id FK
+        bigint product_id FK
+        decimal quantity
+        decimal unit_price
+        decimal discount_amount
+        decimal total_price
+    }
+
+    SALE_PAYMENTS {
+        bigint id PK
+        bigint tenant_id FK
+        bigint sale_id FK
+        string payment_method
+        decimal amount
+        int installments
+        date due_date
+    }
+
+    CASH_SHIFTS {
+        bigint id PK
+        bigint tenant_id FK
+        bigint user_id FK
+        string status
+        datetime opened_at
+        datetime closed_at
+        decimal opening_balance
+        decimal closing_balance
+        decimal difference_amount
+    }
+
+    CASH_MOVEMENTS {
+        bigint id PK
+        bigint tenant_id FK
+        bigint cash_shift_id FK
+        bigint user_id FK
+        string type
+        decimal amount
+        string reason
+    }
+
+    CUSTOMER_RECEIVABLES {
+        bigint id PK
+        bigint tenant_id FK
+        bigint customer_id FK
+        bigint sale_id FK
+        int installment_number
+        int total_installments
+        decimal amount
+        decimal paid_amount
+        date due_date
+        string status
+    }
 
 
 ## Notação
