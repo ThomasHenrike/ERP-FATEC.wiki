@@ -41,7 +41,7 @@ Estudo de viabilidade econômica e financeira para o desenvolvimento de um proje
 * **Duração do Projeto:** 30 meses (2,5 anos)
 * **Tamanho da Equipe:** 6 sócios desenvolvedores/gestores
 * **Modelo de Trabalho:** Remoto / Híbrido Flexível (otimização de custos de infraestrutura física)
-* **Remuneração dos Sócios:** R$ 3.500,00 / mês por sócio (Pró-labore)
+* **Remuneração dos Sócios:** R$ 10.000,00 / mês por sócio (Pró-labore)
 * **Regime Tributário:** Simples Nacional (Anexo V com Fator R enquadrado no Anexo III, alíquota efetiva estimada em **8%** sobre o faturamento bruto)
 * **Margem de Lucro da Empresa:** 20% sobre os custos operacionais (destinada a reserva técnica, investimento interno e remuneração do negócio)
 
