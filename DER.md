@@ -1,8 +1,4 @@
-# Modelo de Dados — ERP-FATEC
 
-Documentação do modelo entidade-relacionamento do sistema, cobrindo os módulos **Core**,
-**Cadastros**, **Estoque** e **Vendas**. Reconstruído a partir das migrations do projeto
-(Laravel + nwidart-modules).
 
 # Modelo de Dados — ERP-FATEC
 
