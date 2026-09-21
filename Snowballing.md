@@ -2,7 +2,7 @@
 
 Este documento compila a base teórica e técnica que justifica a escolha do framework **Laravel (PHP)** para o desenvolvimento do ecossistema ERP modular e *multi-tenant*. A validação foi conduzida através da técnica metodológica de **Snowballing** (Amostragem em Bola de Neve).
 
-## O Artigo-Semente (Ponto de Partida)
+## O Artigo-Raiz (Ponto de Partida)
 Nossa análise partiu do artigo acadêmico **"SISTEMA ERP - GERENCIADOR DE ESTOQUE"** (Lopes & Sousa, 2021 - IFSP Caraguatatuba). A partir deste documento central, rastreamos a literatura para trás (fundamentos que o sustentam) e para frente (evolução da tecnologia no mercado corporativo atual).
 
 ---
