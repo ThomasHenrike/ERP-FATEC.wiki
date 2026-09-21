@@ -30,6 +30,24 @@
 
 # Viabilidade de Cronograma
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A viabilidade do cronograma considera o desenvolvimento da primeira versão funcional do ERP entre setembro e dezembro de 2026, contemplando as etapas de levantamento de requisitos, modelagem, implementação da arquitetura, desenvolvimento dos módulos do MVP, integração, testes e implantação.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O cronograma foi elaborado considerando que o sistema será desenvolvido como um Monólito Modular, com suporte à arquitetura Multi-Tenant desde o início, permitindo que a solução seja inicialmente utilizada em uma empresa e posteriormente expandida para o modelo SaaS, onde também são consideradas as decisões arquiteturais relacionadas ao isolamento entre módulos, prevenção de problemas de performance e utilização de eventos e contratos para comunicação entre os domínios. Ele apresenta viabilidade concentrando-se inicialmente nos módulos de PDV, Estoque e Clientes, e a utilização do Laravel, juntamente com a estrutura de Monólito Modular, permite que os módulos sejam desenvolvidos de forma organizada sem exigir a complexidade de uma arquitetura baseada em microsserviços.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A adoção do Multi-Tenancy desde o início do projeto também deve ser considerada uma atividade prioritária, pois seu desenvolvimento posterior poderia exigir alterações significativas na estrutura de dados e nas regras de acesso. Por isso, a criação da estrutura de tenants e do isolamento dos dados ocorre já na fase de arquitetura, antes da implementação completa dos módulos de negócio.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Da mesma forma, a utilização de Eventos de Domínio, Contratos e Interfaces permite estabelecer desde o começo uma comunicação desacoplada entre os módulos, onde uma venda concluída no PDV poderá gerar um evento responsável por acionar a baixa do estoque, sem que o módulo precise manipular diretamente os modelos internos do módulo de Estoque.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, os testes serão realizados progressivamente durante o desenvolvimento, sendo intensificados em dezembro. Essa estratégia permite identificar problemas de integração, isolamento de dados, regras de negócio e desempenho antes da implantação.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assim, a primeira fase do projeto, iniciada em setembro de 2026, será destinado principalmente ao planejamento, outubro à construção da base arquitetural, outubro à novembro ao desenvolvimento do MVP e dezembro à integração, testes, documentação e implantação. Ao final desse período, espera-se obter uma primeira versão funcional do ERP, preparada estruturalmente para receber os demais módulos previstos no projeto no futuro, como Financeiro, Orçamentos e emissão de documentos fiscais, em etapas posteriores.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na segunda fase, prevista para ocorrer entre fevereiro e junho de 2027, o projeto será direcionado à expansão e ao aprimoramento do ERP a partir da primeira versão funcional desenvolvida na etapa anterior. Nesse período, serão priorizadas a implementação dos módulos de Financeiro, Orçamentos e emissão de documentos fiscais, além da evolução das funcionalidades existentes de PDV, Estoque e Clientes. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Também serão realizados aprimoramentos na arquitetura Multi-Tenant, visando preparar o sistema para atender diferentes empresas de forma segura e independente, bem como melhorias de desempenho, usabilidade e segurança, onde a integração entre os novos módulos e os módulos já existentes será realizada por meio dos eventos, contratos e interfaces definidos na arquitetura inicial, mantendo o baixo acoplamento entre os domínios.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao final destes períodos, espera-se obter uma versão mais completa e consolidada do ERP, com maior cobertura das necessidades operacionais e comerciais do público-alvo e uma estrutura preparada para sua futura disponibilização como solução SaaS.
+
 # Viabilidade Econômica
 
 Estudo de viabilidade econômica e financeira para o desenvolvimento de um projeto de software corporativo por uma equipe de **6 sócios**, simulando a operação de uma microempresa de tecnologia ao longo de **2 anos e meio (30 meses)**.
