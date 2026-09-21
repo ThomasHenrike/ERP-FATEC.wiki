@@ -8,7 +8,7 @@ Nossa análise partiu do artigo acadêmico **"SISTEMA ERP - GERENCIADOR DE ESTOQ
 ---
 
 ## 1. Backward Snowballing (As Raízes - Artigos "Pra Trás")
-O *Backward Snowballing* consiste em analisar as referências utilizadas pelo artigo-semente para encontrar os conceitos fundamentais. Identificamos os seguintes trabalhos que validam a arquitetura e a estratégia do nosso ERP:
+O *Backward Snowballing* consiste em analisar as referências utilizadas pelo artigo-raiz para encontrar os conceitos fundamentais. Identificamos os seguintes trabalhos que validam a arquitetura e a estratégia do nosso ERP:
 
 *   **Desenvolvimento de sistema de gestão de estoque personalizado com o framework Laravel (2019)**
     *   **Autores:** Oliveira, et al. (Universidade Estadual do Centro-Oeste).
