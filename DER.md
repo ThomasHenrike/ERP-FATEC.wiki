@@ -573,3 +573,6 @@ Títulos a receber (crediário / venda a prazo).
 - **FK lógica, não física**: `sales.customer_id` não tem constraint de chave estrangeira no banco (a tabela `customers` foi criada numa migration posterior à de `sales`) — a relação existe na regra de negócio, mas não é garantida pelo SGBD.
 - **Hierarquia**: `categories.parent_id` referencia a própria tabela, permitindo subcategorias.
 - **Exclusão lógica (soft delete)**: presente em `tenants`, `employees`, `suppliers`, `products` e `customers`.
+
+
+https://docs.google.com/presentation/d/1Cywp6a3Ay53cogIiCrSk2xoR6v3QujazLIj9PnQJ3sE/edit?usp=sharing
