@@ -39,7 +39,7 @@ Ao concluir uma venda, o sistema registra automaticamente a saída de cada item 
 
 ## Frente de Caixa (PDV)
 
-<img width="2880" height="1800" alt="Frente de Caixa (PDV)" src="https://github.com/user-attachments/assets/ebf0febd-2bbb-46b0-a773-9297397b0fc3" />
+![Frente de Caixa (PDV)](https://github.com/user-attachments/assets/ebf0febd-2bbb-46b0-a773-9297397b0fc3)
 
 | Recurso | Descrição |
 | :--- | :--- |
@@ -54,7 +54,7 @@ Ao concluir uma venda, o sistema registra automaticamente a saída de cada item 
 
 ## Cadastro de Clientes
 
-<img width="2880" height="1800" alt="Carteira de Clientes" src="https://github.com/user-attachments/assets/859448b6-621e-421b-8c55-850b46e6b1ca" />
+![Carteira de Clientes](https://github.com/user-attachments/assets/859448b6-621e-421b-8c55-850b46e6b1ca)
 
 | Recurso | Descrição |
 | :--- | :--- |
@@ -68,7 +68,7 @@ Ao concluir uma venda, o sistema registra automaticamente a saída de cada item 
 
 ## Controle de Estoque
 
-<img width="2880" height="1800" alt="Controle de Estoque" src="https://github.com/user-attachments/assets/5579c29b-f50e-442c-9381-5855d3804c79" />
+![Controle de Estoque](https://github.com/user-attachments/assets/5579c29b-f50e-442c-9381-5855d3804c79)
 
 | Recurso | Descrição |
 | :--- | :--- |
