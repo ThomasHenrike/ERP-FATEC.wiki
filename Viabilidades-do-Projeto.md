@@ -1,3 +1,98 @@
+# Viabilidade Operacional
+
+A Viabilidade Operacional avalia o conhecimento necessário para construir o projeto: o planejamento, a modelagem e o desenvolvimento de um Sistema Integrado de Gestão Empresarial (ERP) baseado em arquitetura Web modular.
+
+### Conhecimentos Necessários
+
+| Área de Conhecimento | Aplicação no Projeto | Etapas em que é Utilizado |
+| :--- | :--- | :--- |
+| **Desenvolvimento de sistemas Web** | Construção da aplicação e de suas funcionalidades | Desenvolvimento, manutenção |
+| **Lógica de programação** | Implementação das regras de negócio | Desenvolvimento, testes |
+| **Modelagem de dados** | Estruturação do banco de dados e dos relacionamentos | Análise, planejamento |
+| **Desenvolvimento de interfaces** | Criação das telas e da experiência do usuário | Desenvolvimento |
+| **Controle de versão** | Gerenciamento do código-fonte e colaboração da equipe | Todas as etapas |
+
+### Ferramentas Utilizadas no Projeto
+
+| Tecnologias / Ferramenta | Conhecimento Necessário | Papel no projeto |
+| :--- | :--- | :--- |
+| **PHP 8.3+** | Saber como planejar e executar as demandas do projeto utilizando da linguagem de programação para o desenvolvimento do programa, por meio da interpretação, lógica e conhecimento. Ter experiência prévia em programação e áreas correlatas da tecnologia. | Linguagem Principal |
+| **Laravel 11.x / 12.x** | Saber como utilizar o framework Laravel para o desenvolvimento do projeto, por meio da utilização de suas ferramentas, recursos, estrutura e funcionalidades. Ter experiência prévia com desenvolvimento de aplicações utilizando PHP e conhecimento em frameworks backend. | Framework Backend |
+| **MySQL** | Saber como utilizar o banco de dados MySQL para o armazenamento e gerenciamento das informações do projeto, por meio da criação, consulta, alteração e exclusão de dados. Ter experiência prévia com bancos de dados relacionais e conhecimento em SQL. | Banco de Dados Relacional |
+| **Blade Templates & Tailwind CSS** | Saber como desenvolver e estruturar as interfaces do projeto utilizando o sistema de templates Blade e o framework Tailwind CSS, por meio da criação, organização e estilização das páginas. Ter experiência prévia com desenvolvimento frontend e conhecimento em HTML e CSS. | Camada de Apresentação (UI) |
+| **Git & GitHub** | Saber como utilizar as ferramentas Git e GitHub para o controle e gerenciamento do código-fonte do projeto, por meio da criação de commits, branches, versionamento e compartilhamento do código. Ter experiência prévia com controle de versão e desenvolvimento colaborativo. | Controle de Versão |
+
+# Viabilidade Técnica
+
+A Viabilidade Técnica analisa se os recursos tecnológicos, ferramentas, linguagens e infraestrutura escolhidos são adequados para construir e manter o ERP.
+
+| Camada / Recurso | Tecnologia | Função no Projeto | Justificativa da Viabilidade |
+| :--- | :--- | :--- | :--- |
+| **Linguagem principal** | PHP 8.3+ | Implementação das regras de negócio e funcionalidades | Linguagem robusta para o desenvolvimento de aplicações Web |
+| **Framework** | Laravel | Organização da aplicação, rotas, autenticação, validações e acesso ao banco | Oferece recursos prontos e suporte a uma arquitetura modular |
+| **Banco de dados** | MySQL | Armazenamento e gerenciamento das informações | Banco relacional capaz de lidar com grandes volumes de dados e múltiplos relacionamentos; integração nativa com o Laravel |
+| **Apresentação** | Blade Templates | Construção dinâmica das páginas | Integrado ao Laravel, permite reaproveitar componentes entre os módulos |
+| **Estilização** | Tailwind CSS | Criação e padronização dos elementos visuais | Facilita interfaces organizadas e responsivas |
+| **Controle de versão** | Git & GitHub | Histórico de alterações, branches e colaboração | Mantém o histórico das modificações e facilita a manutenção e evolução |
+| **Arquitetura** | Web modular | Separação do ERP em módulos independentes | Permite expandir o sistema conforme novas necessidades e separa as responsabilidades entre camadas |
+
+**Conclusão:** as ferramentas escolhidas são compatíveis entre si e possuem os recursos necessários para o desenvolvimento, a implantação, a manutenção e a futura expansão do sistema. Portanto, o projeto apresenta **viabilidade técnica**.
+
+# Viabilidade de Cronograma
+
+A primeira versão funcional do ERP será desenvolvida entre setembro e dezembro de 2026. A segunda fase, de expansão, ocorrerá entre fevereiro e junho de 2027.
+
+### Decisões Arquiteturais que Sustentam o Cronograma
+
+| Decisão | Descrição | Impacto no Cronograma |
+| :--- | :--- | :--- |
+| **Monólito Modular** | Módulos organizados dentro de uma única aplicação Laravel | Evita a complexidade de microsserviços e acelera o desenvolvimento |
+| **Multi-Tenancy desde o início** | Estrutura de tenants e isolamento de dados criados já na fase de arquitetura | Evita retrabalho na estrutura de dados e nas regras de acesso ao migrar para SaaS |
+| **Eventos de Domínio, Contratos e Interfaces** | Comunicação desacoplada entre módulos (ex.: venda concluída no PDV gera evento que baixa o estoque) | Novos módulos são integrados sem alterar os existentes |
+| **Foco inicial no MVP** | Prioridade para os módulos de PDV, Estoque e Clientes | Reduz o escopo da primeira entrega a um período viável |
+| **Testes progressivos** | Testes durante todo o desenvolvimento, intensificados em dezembro | Identifica problemas de integração, isolamento, regras de negócio e desempenho antes da implantação |
+
+### Fase 1 — Primeira Versão Funcional (setembro a dezembro de 2026)
+
+| Período | Etapa | Atividades |
+| :--- | :--- | :--- |
+| **Setembro/2026** | Planejamento | Levantamento de requisitos e modelagem |
+| **Outubro/2026** | Base arquitetural | Monólito Modular, Multi-Tenancy, eventos e contratos |
+| **Outubro a novembro/2026** | Desenvolvimento do MVP | Módulos de PDV, Estoque e Clientes |
+| **Dezembro/2026** | Integração e implantação | Integração, testes, documentação e implantação |
+
+**Resultado esperado:** primeira versão funcional do ERP, preparada para receber os demais módulos.
+
+### Fase 2 — Expansão e Aprimoramento (fevereiro a junho de 2027)
+
+| Frente de Trabalho | Atividades |
+| :--- | :--- |
+| **Novos módulos** | Financeiro, Orçamentos e emissão de documentos fiscais |
+| **Evolução do MVP** | Melhorias em PDV, Estoque e Clientes |
+| **Multi-Tenant** | Aprimoramentos para atender diferentes empresas de forma segura e independente |
+| **Qualidade** | Melhorias de desempenho, usabilidade e segurança |
+| **Integração** | Novos módulos conectados por eventos, contratos e interfaces, mantendo baixo acoplamento |
+
+**Resultado esperado:** versão mais completa e consolidada do ERP, preparada para disponibilização como solução SaaS.
+
+```mermaid
+gantt
+    title Cronograma do Projeto ERP
+    dateFormat YYYY-MM-DD
+    axisFormat %b/%y
+
+    section Fase 1 - MVP
+    Planejamento e modelagem        :a1, 2026-09-01, 30d
+    Base arquitetural               :a2, 2026-10-01, 31d
+    Desenvolvimento do MVP          :a3, 2026-10-01, 61d
+    Integração, testes e implantação :a4, 2026-12-01, 31d
+
+    section Fase 2 - Expansão
+    Financeiro, Orçamentos e Fiscal :b1, 2027-02-01, 150d
+    Evolução do MVP e Multi-Tenant  :b2, 2027-02-01, 150d
+    Desempenho, usabilidade e segurança :b3, 2027-04-01, 91d
+```
+
 # Viabilidade Econômica
 
 Estudo de viabilidade econômica e financeira para o desenvolvimento do software por uma equipe de **6 sócios**, simulando a operação de uma microempresa de tecnologia ao longo de **30 meses (2 anos e meio)**.
