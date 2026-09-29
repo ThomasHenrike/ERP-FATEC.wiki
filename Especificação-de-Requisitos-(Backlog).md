@@ -52,6 +52,7 @@ O sistema tem como objetivo centralizar e automatizar os fluxos essenciais de ne
 | **RNF01** | Design | O site deve manter um layout padronizado em todas as páginas, com menus e botões posicionados de forma consistente e identificados por rótulos claros. | 95 |
 | **RNF02** | Tempo de resposta | O sistema deve ter um tempo de resposta entre suas operações inferior a 5 segundos. | 90 |
 | **RNF03** | Navegação | O usuário deverá ser capaz de acessar qualquer página do sistema em no máximo 3 cliques. | 100 |
+| **RNF04** | Segurança | O sistema deverá ter diversas camadas de segurança para impedir invasões e vazamento de dados | 98 |
 
 ---
 
