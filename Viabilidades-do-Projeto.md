@@ -14,6 +14,53 @@
 | **Git & GitHub** | Saber como utilizar as ferramentas Git e GitHub para o controle e gerenciamento do código-fonte do projeto, por meio da criação de commits, branches, versionamento e compartilhamento do código. Ter experiência prévia com controle de versão e desenvolvimento colaborativo. | Controle de Versão |
 
 # Viabilidade Técnica
+
+A Viabilidade Técnica analisa os recursos tecnológicos, ferramentas, linguagens e infraestrutura necessários para construir e manter o projeto: um Sistema Integrado de Gestão Empresarial (ERP) baseado em arquitetura Web modular.
+
+| Camada / Recurso | Tecnologia | Função no projeto | Justificativa da viabilidade |
+|---|---|---|---|
+| Linguagem principal | PHP 8.3+ | Implementação das regras de negócio e funcionalidades do sistema | Linguagem madura e robusta para o desenvolvimento de aplicações Web |
+| Framework | Laravel | Organização da aplicação, rotas, autenticação, validações e acesso ao banco | Oferece recursos prontos e suporte a uma arquitetura modular |
+| Banco de dados | MySQL | Armazenamento e gerenciamento das informações | Banco relacional capaz de lidar com grandes volumes de dados e múltiplos relacionamentos; integração nativa com o Laravel |
+| Camada de apresentação | Blade Templates | Construção dinâmica das páginas | Integrado ao Laravel, permite reaproveitar componentes entre os módulos |
+| Estilização | Tailwind CSS | Criação e padronização dos elementos visuais | Facilita interfaces organizadas e responsivas |
+| Controle de versão | Git & GitHub | Histórico de alterações, branches e colaboração | Mantém o histórico das modificações e facilita a manutenção e evolução |
+| Arquitetura | Web modular | Separação do ERP em módulos independentes | Permite expandir o sistema conforme novas necessidades e separa as responsabilidades entre camadas |
+
+### Integração entre as tecnologias
+
+```mermaid
+flowchart TB
+    U([Usuário / Navegador]) --> V
+
+    subgraph Apresentacao[Camada de Apresentação]
+        V[Blade Templates]
+        T[Tailwind CSS]
+        T -.estiliza.-> V
+    end
+
+    subgraph Aplicacao[Camada de Aplicação - PHP 8.3+ com Laravel]
+        R[Rotas e Autenticação]
+        N[Regras de Negócio e Validações]
+        subgraph Modulos[Arquitetura Web Modular]
+            M1[Cadastros]
+            M2[Estoque]
+            M3[Vendas]
+            M4[Financeiro]
+            M5[Fiscal]
+        end
+        R --> N --> Modulos
+    end
+
+    subgraph Dados[Camada de Dados]
+        DB[(MySQL)]
+    end
+
+    V --> R
+    Modulos --> DB
+
+    G[Git & GitHub] -.versiona o código de.-> Aplicacao
+    G -.versiona o código de.-> Apresentacao
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Viabilidade Técnica baseia-se na análise dos recursos tecnológicos, ferramentas, linguagens e infraestrutura necessários para a construção e funcionamento do projeto. O projeto consiste no planejamento, modelagem e desenvolvimento de um Sistema Integrado de Gestão Empresarial (ERP) baseado em arquitetura Web modular, sendo necessário avaliar se as tecnologias escolhidas são adequadas para atender às necessidades do sistema.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A utilização do PHP 8.3+ como linguagem principal apresenta viabilidade técnica devido à sua capacidade de desenvolver aplicações Web robustas, permitindo a implementação das regras de negócio e funcionalidades necessárias para o sistema, onde o Laravel complementa essa estrutura fornecendo recursos para organização da aplicação, gerenciamento de rotas, autenticação, validações, acesso ao banco de dados e desenvolvimento de uma arquitetura modular.
