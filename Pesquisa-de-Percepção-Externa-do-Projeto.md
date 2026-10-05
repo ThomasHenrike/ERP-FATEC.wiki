@@ -9,6 +9,9 @@ A intenção não foi avaliar aspectos técnicos da implementação, mas compree
 Antes de responder às perguntas, os participantes receberam uma breve apresentação do projeto, e foram utilizadas perguntas de múltipla escolha para facilitar a participação e permitir uma análise quantitativa dos resultados.
 
 Ao todo, foram avaliados 22 pessoas ao longo de 8 perguntas elaboradas para o desenvolvimento do questionário.
+
+<img width="937" height="726" alt="image" src="https://github.com/user-attachments/assets/54ff709f-e061-4ba7-95f8-45d1f781679a" />
+
 ***
 ### 1- A proposta do sistema ficou clara para você?
 <img width="580" height="269" alt="image" src="https://github.com/user-attachments/assets/41aed1f9-7744-4f77-96bb-b28d3d5e2b04" />
