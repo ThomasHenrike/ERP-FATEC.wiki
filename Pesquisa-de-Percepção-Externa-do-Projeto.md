@@ -10,7 +10,7 @@ Antes de responder às perguntas, os participantes receberam uma breve apresenta
 
 Ao todo, foram avaliados 22 pessoas ao longo de 8 perguntas elaboradas para o desenvolvimento do questionário.
 
-<img width="937" height="726" alt="image" src="https://github.com/user-attachments/assets/54ff709f-e061-4ba7-95f8-45d1f781679a" />
+<img width="857" height="695" alt="image" src="https://github.com/user-attachments/assets/91209c8b-d48c-418f-a8d8-4503ddd5b715" />
 
 ***
 ### 1- A proposta do sistema ficou clara para você?
