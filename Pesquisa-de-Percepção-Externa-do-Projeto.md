@@ -23,7 +23,7 @@ A maioria dos participantes entendeu bem a proposta apresentada. 12 consideraram
 
 Os resultados mostram que 12 dos participantes nunca tiveram contato com um sistema semelhante, enquanto 10 já tiveram. Isso indica que, para mais da metade, a proposta apresenta uma solução diferente de algo que já conhecem.
 ***
-### 3- Você acha interessante trazer algo que normalmente é feito manualmente para algo mais automatizado?
+### 3- Você acha interessante trazer algo que normalmente é feito manualmente para algo mais automatizado, mesmo que necessite de um tempo de treinamento?
 <img width="541" height="270" alt="image" src="https://github.com/user-attachments/assets/ac00768f-097d-4ad0-a92d-0597915caf89" />
 
 A resposta foi bastante positiva: 18 dos participantes disseram que sim. Isso demonstra que existe um interesse significativo em substituir processos manuais por uma solução automatizada, mesmo que seja necessário algum período de adaptação ou treinamento. 3 responderam talvez.
