@@ -11,7 +11,7 @@ Antes de responder às perguntas, os participantes receberam uma breve apresenta
 Ao todo, foram avaliados 22 pessoas ao longo de 8 perguntas elaboradas para o desenvolvimento do questionário.
 
 ### A proposta do sistema ficou clara para você?
-<img width="579" height="289" alt="image" src="https://github.com/user-attachments/assets/1738fb32-5c5d-4eed-8efc-26946365b950" />
+<img width="580" height="269" alt="image" src="https://github.com/user-attachments/assets/41aed1f9-7744-4f77-96bb-b28d3d5e2b04" />
 
 A maioria dos participantes entendeu bem a proposta apresentada. 54,5% consideraram a ideia muito clara e 38,4% consideraram clara, mostrando que o funcionamento e o objetivo do sistema foram compreendidos pela maior parte das pessoas.
 
