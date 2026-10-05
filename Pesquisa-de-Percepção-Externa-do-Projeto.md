@@ -1,5 +1,5 @@
 ## Objetivo
-Com o objetivo de obter uma visão externa sobre as decisões tomadas durante o desenvolvimento do MERP-FATEC, foi elaborado um formulário destinado a pessoas que não participaram diretamente do projeto.
+Com o objetivo de obter uma visão externa sobre as decisões tomadas durante o desenvolvimento do projeto MERP, foi elaborado um formulário destinado a pessoas que não participaram diretamente do projeto.
 
 A pesquisa buscou avaliar a percepção dos participantes sobre a proposta do sistema, sua clareza, as funcionalidades planejadas, a utilização de uma solução web e a abordagem de automação e modularidade adotada no projeto.
 
