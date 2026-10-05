@@ -8,6 +8,7 @@ A intenção não foi avaliar aspectos técnicos da implementação, mas compree
 ## Questionário
 Antes de responder às perguntas, os participantes receberam uma breve apresentação do projeto, e foram utilizadas perguntas de múltipla escolha para facilitar a participação e permitir uma análise quantitativa dos resultados.
 
+
 <img width="579" height="289" alt="image" src="https://github.com/user-attachments/assets/1738fb32-5c5d-4eed-8efc-26946365b950" />
 <img width="546" height="281" alt="image" src="https://github.com/user-attachments/assets/8dcd91c4-9e3e-46d0-af8e-c95452315c29" />
 <img width="571" height="331" alt="image" src="https://github.com/user-attachments/assets/b1aab54f-5763-4a61-8547-590e1ffcb24a" />
