@@ -16,36 +16,36 @@ Ao todo, foram avaliados 22 pessoas ao longo de 8 perguntas elaboradas para o de
 A maioria dos participantes entendeu bem a proposta apresentada. 54,5% consideraram a ideia muito clara e 38,4% consideraram clara, mostrando que o funcionamento e o objetivo do sistema foram compreendidos pela maior parte das pessoas.
 
 ### Você já teve contato com um sistema como esse?
-<img width="546" height="281" alt="image" src="https://github.com/user-attachments/assets/8dcd91c4-9e3e-46d0-af8e-c95452315c29" />
+<img width="537" height="276" alt="image" src="https://github.com/user-attachments/assets/a691df31-438b-43e2-b0fc-21ce69f0885c" />
 
 Os resultados mostram que 54,5% dos participantes nunca tiveram contato com um sistema semelhante, enquanto 45,5% já tiveram. Isso indica que, para mais da metade, a proposta apresenta uma solução diferente de algo que já conhecem.
 
 ### Você acha interessante trazer algo que normalmente é feito manualmente para algo mais automatizado?
-<img width="571" height="331" alt="image" src="https://github.com/user-attachments/assets/b1aab54f-5763-4a61-8547-590e1ffcb24a" />
+<img width="541" height="270" alt="image" src="https://github.com/user-attachments/assets/ac00768f-097d-4ad0-a92d-0597915caf89" />
 
 A resposta foi bastante positiva: 81,8% dos participantes disseram que sim. Isso demonstra que existe um interesse significativo em substituir processos manuais por uma solução automatizada, mesmo que seja necessário algum período de adaptação ou treinamento. 13,6% responderam talvez.
 
 ### A quantidade de funcionalidades proposta, na sua opinião, parece:
-<img width="567" height="285" alt="image" src="https://github.com/user-attachments/assets/6bdf195f-d761-4b91-9c37-0664eecc8ed3" />
+<img width="578" height="270" alt="image" src="https://github.com/user-attachments/assets/f6bf1b3c-c9cc-47bb-b411-797d58390c8a" />
 
 A maioria dos participantes considerou a quantidade de funcionalidades adequada, representando 90,9% das respostas. Isso mostra que o sistema apresenta uma quantidade equilibrada de recursos, sem parecer excessivo ou insuficiente.
 
 ### Você utilizaria um sistema como o proposto em uma pequena empresa, caso estivesse disponível?
-<img width="632" height="304" alt="image" src="https://github.com/user-attachments/assets/12d4a942-777d-487d-bd59-6b695f4e94cc" />
+<img width="693" height="256" alt="image" src="https://github.com/user-attachments/assets/4ec99d1b-64dc-489f-afae-efc0bc21a4df" />
 
 Os resultados mostram uma boa possibilidade de aceitação. 59,1% responderam que provavelmente utilizariam e 31,8% afirmaram que utilizariam com certeza. Apenas 9,1% responderam “talvez”, indicando um interesse geral bastante positivo.
 
 ### Quais funcionalidades você considera mais importantes ou mais utilizaria, se fosse cliente do nosso produto?
-<img width="736" height="340" alt="image" src="https://github.com/user-attachments/assets/2bfb85fc-c919-4d91-89fd-251f08f3f627" />
+<img width="872" height="311" alt="image" src="https://github.com/user-attachments/assets/8c0505f3-69fe-4118-bda8-8cd09cd0153b" />
 
 A funcionalidade mais escolhida foi o Controle de Vendas/PDV, com 77,3% das respostas. Em seguida aparecem o controle financeiro (68,2%), relatórios e emissão de documentos fiscais (63,6%), controle de estoque (59,1%) e, por último, orçamentos (45,5%). Isso mostra que os usuários valorizam principalmente recursos ligados às vendas, finanças e controle das operações da empresa.
 
 ### O nosso sistema será integrado na internet por meio de um site. Você acredita que isso seja adequado?
-<img width="743" height="310" alt="image" src="https://github.com/user-attachments/assets/c44eb85a-ca7f-46d3-abcd-2a5ce726bcd3" />
+<img width="716" height="273" alt="image" src="https://github.com/user-attachments/assets/a3fd7a37-e4fd-4f71-8380-c825574db090" />
 
 A maioria dos participantes, 59,1%, considerou adequado disponibilizar o sistema por meio de um site. Porém, 40,9% preferem utilizar um aplicativo ou software, mostrando que ainda existe uma parcela significativa que prefere outras formas de acesso.
 
 ### Você já viu sistemas com propostas parecidas com o nosso projeto?
-<img width="738" height="289" alt="image" src="https://github.com/user-attachments/assets/2da66e51-308f-42ab-95dd-896364d9e2c7" />
+<img width="743" height="266" alt="image" src="https://github.com/user-attachments/assets/6c731b0a-95d3-4f31-8dd6-ef4fa58933cf" />
 
 Os resultados mostram que 54,5% dos participantes não conhecem sistemas semelhantes, mas consideraram interessantes as funcionalidades propostas. 27,3% já conhecem sistemas parecidos, mas acreditam que as funcionalidades do nosso projeto podem ser melhores. Já 9,1% conhecem outros sistemas e 9,1% não acharam a proposta interessante. Isso indica que o projeto apresenta uma proposta nova e atrativa para boa parte dos participantes.
