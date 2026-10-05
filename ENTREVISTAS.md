@@ -1,4 +1,5 @@
 📊 Levantamento e Amostragem de Pesquisa
+---
 Esta página documenta os resultados da nossa pesquisa com usuários sobre a adoção e experiência com sistemas ERP. Aqui apresentamos os dados coletados da nossa amostra, destacando a proporção de uso dessas ferramentas, os softwares mapeados no mercado e as principais percepções e dificuldades dos entrevistados em relação à digitalização de processos corporativos.
 
 <img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/f3d754db-bc6f-4e2b-b801-6eeb6e3dd93c" />
@@ -13,7 +14,8 @@ Smartsheet
 
 Employment Hero
 
-Principais Desafios e Dificuldades no Uso de ERPs que percebemos ao analisar o feedback dos entrevistados. 
+---
+PRINCIPAIS DESAFIOS E DIFICULDADES NO USO DE ERPs 
 
 Curva de Aprendizado Elevada: Os sistemas costumam exigir um tempo de treinamento muito grande e desproporcional para que os usuários consigam executar tarefas operacionais simples.
 
