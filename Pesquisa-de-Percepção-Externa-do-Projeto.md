@@ -11,6 +11,7 @@ Antes de responder às perguntas, os participantes receberam uma breve apresenta
 Ao todo, foram avaliados 22 pessoas ao longo de 8 perguntas elaboradas para o desenvolvimento do questionário.
 
 ### A proposta do sistema ficou clara para você?
+***
 <img width="580" height="269" alt="image" src="https://github.com/user-attachments/assets/41aed1f9-7744-4f77-96bb-b28d3d5e2b04" />
 
 A maioria dos participantes entendeu bem a proposta apresentada. 54,5% consideraram a ideia muito clara e 38,4% consideraram clara, mostrando que o funcionamento e o objetivo do sistema foram compreendidos pela maior parte das pessoas.
@@ -49,3 +50,4 @@ A maioria dos participantes, 59,1%, considerou adequado disponibilizar o sistema
 <img width="743" height="266" alt="image" src="https://github.com/user-attachments/assets/6c731b0a-95d3-4f31-8dd6-ef4fa58933cf" />
 
 Os resultados mostram que 54,5% dos participantes não conhecem sistemas semelhantes, mas consideraram interessantes as funcionalidades propostas. 27,3% já conhecem sistemas parecidos, mas acreditam que as funcionalidades do nosso projeto podem ser melhores. Já 9,1% conhecem outros sistemas e 9,1% não acharam a proposta interessante. Isso indica que o projeto apresenta uma proposta nova e atrativa para boa parte dos participantes.
+
