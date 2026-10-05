@@ -48,7 +48,7 @@ A funcionalidade mais escolhida foi o Controle de Vendas/PDV, com 77,3% das resp
 
 A maioria dos participantes, sendo eles 13, considerou adequado disponibilizar o sistema por meio de um site. Porém, 9 preferem utilizar um aplicativo ou software, mostrando que ainda existe uma parcela significativa que prefere outras formas de acesso.
 ***
-### 8- Você já viu sistemas com propostas parecidas com o nosso projeto?
+### 8- Você já viu sistemas com propostas parecidas com o do nosso projeto?
 <img width="743" height="266" alt="image" src="https://github.com/user-attachments/assets/6c731b0a-95d3-4f31-8dd6-ef4fa58933cf" />
 
 Os resultados mostram que 12 dos participantes não conhecem sistemas semelhantes, mas consideraram interessantes as funcionalidades propostas. 8 já conhecem sistemas parecidos, mas acreditam que as funcionalidades do nosso projeto podem ser melhores. Já 2 conhecem outros sistemas e os outros 2 não acharam a proposta interessante. Isso indica que o projeto apresenta uma proposta nova e atrativa para boa parte dos participantes.
