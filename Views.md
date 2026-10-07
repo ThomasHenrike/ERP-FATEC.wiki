@@ -22,7 +22,7 @@ está sempre atualizado.
 
 ## Views do sistema
 
-| View | Finalidade | Tabelas usadas | Tópico da aula |
+| View | Finalidade | Tabelas usadas | Objetivo |
 |---|---|---|---|
 | `vw_estoque_abaixo_minimo` | Produtos ativos com estoque abaixo do mínimo | `products`, `categories`, `suppliers` | Simplificação |
 | `vw_vendas_detalhadas` | Venda com cliente, vendedor e operador | `sales`, `users`, `customers`, `employees` | Simplificação |
