@@ -54,10 +54,10 @@ WHERE p.deleted_at IS NULL AND p.is_active = 1
 
 Exemplo de resultado com os dados de demonstração:
 
-| produto | categoria | current_stock | min_stock | falta |
-|---|---|---|---|---|
-| Disjuntor Monopolar DIN 20A | Disjuntores e Quadros de Distribuicao | 4 | 20 | 16 |
-| Lampada LED Bulbo 9W 6500K | Iluminacao e Lampadas | 0 | 40 | 40 |
+| code | produto | categoria | fornecedor | current_stock | min_stock | falta |
+|---|---|---|---|---|---|---|
+| 4 | Disjuntor Monopolar DIN 20A | Disjuntores e Quadros de Distribuicao | NULL | 4 | 20 | 16 |
+| 8 | Lampada LED Bulbo 9W 6500K | Iluminacao e Lampadas | NULL | 0 | 40 | 40 |
 
 ### vw_vendas_detalhadas
 
@@ -74,6 +74,13 @@ JOIN users u ON u.id = v.user_id
 LEFT JOIN customers cl ON cl.id = v.customer_id
 LEFT JOIN employees e ON e.id = v.seller_id;
 ```
+
+Exemplo de resultado (venda a prazo de R$ 600,00 lançada para ilustrar — os dados de
+demonstração não trazem vendas):
+
+| numero_venda | data_venda | cliente | vendedor | operador | payment_method | total_amount | status |
+|---|---|---|---|---|---|---|---|
+| 1 | 2026-10-07 20:40:52 | Instalacoes Eletricas Rio Ltda | Joao Silva | Administrador do Sistema | on_account | 600 | completed |
 
 ### vw_contas_receber_abertas
 
@@ -92,6 +99,14 @@ JOIN sales v ON v.id = r.sale_id
 WHERE r.status IN ('pending', 'overdue');
 ```
 
+Exemplo de resultado, consultado em 07/10/2026 (a mesma venda de exemplo, em 2 parcelas de
+R$ 300,00: a primeira vencida e com R$ 100,00 já pagos, a segunda ainda a vencer):
+
+| cliente | numero_venda | installment_number | total_installments | due_date | saldo | dias_atraso |
+|---|---|---|---|---|---|---|
+| Instalacoes Eletricas Rio Ltda | 1 | 1 | 2 | 2026-09-22 | 200 | 15 |
+| Instalacoes Eletricas Rio Ltda | 1 | 2 | 2 | 2026-10-22 | 300 | 0 |
+
 ### vw_kardex
 
 Ficha de movimentação de estoque já legível, com o saldo antes e depois de cada movimento.
@@ -104,6 +119,14 @@ FROM stock_movements m
 JOIN products p ON p.id = m.product_id
 LEFT JOIN users u ON u.id = m.user_id;
 ```
+
+Exemplo de resultado com os dados de demonstração (3 das 14 linhas):
+
+| data | code | produto | type | quantity | previous_stock | current_stock | usuario |
+|---|---|---|---|---|---|---|---|
+| 2026-10-07 20:40:44 | 1 | Cabo Flexivel 2,5mm² 750V (Rolo 100m) | in | 35 | 0 | 35 | Administrador do Sistema |
+| 2026-10-07 20:40:44 | 2 | Cabo Flexivel 4,0mm² 750V (Rolo 100m) | in | 22 | 0 | 22 | Administrador do Sistema |
+| 2026-10-07 20:40:44 | 3 | Disjuntor Bipolar DIN 40A | in | 60 | 0 | 60 | Administrador do Sistema |
 
 ## Segurança através de views
 
@@ -122,6 +145,16 @@ JOIN tenant_user tu ON tu.user_id = u.id
 JOIN tenants t ON t.id = tu.tenant_id;
 ```
 
+Exemplo de resultado com os dados de demonstração — repare que não há coluna de senha:
+
+| id | name | email | empresa | role | is_active |
+|---|---|---|---|---|---|
+| 1 | Administrador do Sistema | admin@erp.local | Empresa Matriz Servicos e Comercio LTDA | admin | 1 |
+| 2 | Thiago | thiago@teste.erp | Empresa Teste - Thiago | admin | 1 |
+| 3 | Matheus | matheusfelipe@teste.erp | Empresa Teste - Matheus Felipe | admin | 1 |
+| 4 | Pedro | pedro@teste.erp | Empresa Teste - Pedro | admin | 1 |
+| 5 | Leonardo | leonardo@teste.erp | Empresa Teste - Leonardo | admin | 1 |
+
 ### vw_empresas_publico
 
 A tabela `tenants` guarda o caminho e a senha do certificado digital, além dos dados de
@@ -133,6 +166,15 @@ SELECT id, name, trade_name, document, email, phone, city, state, is_active
 FROM tenants
 WHERE deleted_at IS NULL;
 ```
+
+Exemplo de resultado com os dados de demonstração (3 das 5 linhas; as empresas de teste foram
+cadastradas só com nome e documento, por isso os demais campos vêm `NULL`):
+
+| id | name | trade_name | document | email | phone | city | state | is_active |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Empresa Matriz Servicos e Comercio LTDA | Matriz Materiais Eletricos | 12.345.678/0001-90 | contato@empresamatriz.local | 11999998888 | NULL | NULL | 1 |
+| 2 | Empresa Teste - Thiago | NULL | 11111111000101 | NULL | NULL | NULL | NULL | 1 |
+| 4 | Empresa Teste - Pedro | NULL | 33333333000103 | NULL | NULL | NULL | NULL | 1 |
 
 ### Aplicando a restrição
 
