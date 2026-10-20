@@ -76,23 +76,76 @@ Para construir um ERP eficiente, escalável e alinhado com as necessidades reais
 
 ## 2. Área de Atuação
 
-A estratégia de expansão geográfica e de mercado do ERP está estruturada em etapas progressivas para garantir a viabilidade técnica e financeira do projeto acadêmico e comercial.
+A expansão do ERP acontece em duas etapas: primeiro a **microrregião** (Itapira), para validar o produto com clientes reais, e logo em seguida a **macrorregião**, que é quem traz o retorno do investimento. As metas abaixo foram calculadas a partir da [Viabilidade Econômica](Viabilidades-do-Projeto), que exige um faturamento de **R$ 103.464,29 por mês** para cobrir custos, margem de lucro e impostos.
 
-### 2.1. Microrregião (Região Inicial de Implementação)
-* **Definição:** 
-  * A fase inicial (MVP - Produto Mínimo Viável) será focada na cidade sede da faculdade ou em um polo comercial/bairro específico da região.
-* **Público-alvo local:** 
+### Premissas das metas
+
+| Premissa | Valor adotado | Origem |
+| :--- | :--- | :--- |
+| Empresas em Itapira | ≈ 11.000 | Estimativa da equipe (inclui MEIs) |
+| Mensalidade por empresa | R$ 99,00 | Valor de referência para ERPs de pequenas empresas |
+| Custo fixo mensal | R$ 72.900,00 | Viabilidade Econômica (sem os notebooks) |
+| Investimento inicial | R$ 60.000,00 | Viabilidade Econômica (6 notebooks, mês 1) |
+| Imposto | 13,13% sobre o faturamento | Simples Nacional, Anexo III |
+| Início das vendas | Janeiro de 2027 | Após a Fase 1 do cronograma |
+
+### 2.1. Microrregião — Itapira (validação)
+
+* **Definição:**
+  * A fase inicial (MVP - Produto Mínimo Viável) é focada em Itapira, cidade sede do projeto.
+* **Público-alvo local:**
   * Pequenos comércios locais (lojas de roupas, minimercados, prestadores de serviços, lanchonetes) que ainda utilizam planilhas do Excel ou cadernos para controle financeiro e de estoque.
+* **Meta:**
+
+| Indicador | Meta |
+| :--- | :--- |
+| Participação de mercado | **10% das empresas de Itapira** |
+| Clientes | **1.100 clientes até dezembro de 2028** |
+| Ritmo de entrada | ≈ 46 clientes novos por mês, a partir de janeiro de 2027 |
+| Validação (1º semestre de 2027) | 275 clientes até junho de 2027 |
+| Faturamento com a meta atingida | 1.100 × R$ 99,00 = **R$ 108.900,00 por mês** |
+| Mínimo para cobrir a Viabilidade | 1.045 clientes (9,5%) |
+
 * **Estratégia de Implementação:**
   * **Abordagem Direta / Porta a Porta:** Visitas presenciais aos lojistas para apresentar o sistema.
   * **Implementação Assistida:** A própria equipe do projeto realiza o setup inicial, cadastro de produtos e treinamento presencial dos funcionários do cliente.
-  * **Feedback Direto:** Ciclos curtos de feedback para ajustar bugs e usabilidade do sistema PHP em tempo real.
+  * **Feedback Direto:** Ciclos curtos de feedback para ajustar bugs e usabilidade do sistema em tempo real.
 
-### 2.2. Macrorregião (Expansão após Consolidação)
-* **Definição:** 
-  * Expansão para a região metropolitana, estado inteiro ou nível nacional através de canais digitais, após o sistema estar estável e validado na microrregião.
+> Sozinha, a microrregião cobre o custo mensal, mas não devolve o investimento: com Itapira apenas, o retorno ficaria para julho de 2032. Por isso a macrorregião começa logo depois da validação, e Itapira continua crescendo em paralelo, já que ali o cliente custa menos (sem anúncio e sem comissão).
+
+### 2.2. Macrorregião — Expansão a partir de julho de 2027
+
+* **Definição:**
+  * Expansão para as cidades vizinhas, o estado e depois o país por canais digitais, começando em **julho de 2027**, quando a Fase 2 do cronograma entrega os módulos Financeiro, Orçamentos e Fiscal.
+* **Condição para iniciar:** a expansão só começa em julho de 2027 se, em junho de 2027, a validação em Itapira tiver alcançado:
+  * pelo menos **250 clientes ativos**;
+  * **cancelamento abaixo de 3% ao mês**;
+  * suporte respondendo os chamados **no mesmo dia**.
+
+  Se a condição não for atingida, a expansão é adiada para janeiro de 2028.
+* **Meta:**
+
+| Indicador | Meta |
+| :--- | :--- |
+| Clientes na macrorregião | **2.000 clientes até junho de 2029** |
+| Ritmo de entrada | ≈ 83 clientes novos por mês |
+| Total de clientes (micro + macro) | ≈ **3.100 clientes** |
+| Faturamento com as metas atingidas | ≈ **R$ 307.000,00 por mês** |
+
+* **Custos adicionais da expansão:**
+
+| Custo | Valor |
+| :--- | ---: |
+| Anúncios (Google Ads e redes sociais) | R$ 15.000,00 / mês |
+| Suporte remoto (2 atendentes) | R$ 10.000,00 / mês |
+| Servidores maiores | + R$ 2.500,00 / mês |
+| Custo de aquisição por cliente novo | R$ 250,00 por cliente |
+| Comissão dos contadores parceiros | 10% da mensalidade |
+
+  Só para pagar esses custos são necessários **361 clientes** na macrorregião.
+
 * **Campanhas de Marketing:**
-  * **Inbound Marketing / SEO:** Criação de conteúdos no blog do ERP focados em termos de busca de PMEs (ex: *"como controlar estoque de loja pequena"*, *"sistema PDV web em PHP"*).
+  * **Inbound Marketing / SEO:** Criação de conteúdos no blog do ERP focados em termos de busca de PMEs (ex: *"como controlar estoque de loja pequena"*, *"sistema PDV web"*).
   * **Tráfego Pago:** Anúncios segmentados no Google Ads e redes sociais para empresários e gerentes comerciais.
   * **Parcerias Estratégicas:** Parcerias com escritórios de contabilidade locais (contadores costumam indicar sistemas de gestão para seus clientes facilitarem a importação de dados fiscais).
 * **Criação de Filiais / Suporte Regional:**
@@ -100,3 +153,32 @@ A estratégia de expansão geográfica e de mercado do ERP está estruturada em 
 * **Novos Produtos e Serviços (Escala):**
   * Desenvolvimento de pacotes corporativos avançados.
   * Lançamento de módulos adicionais monetizados (ex: Módulo de Business Intelligence/Dashboards avançados, integração nativa com marketplaces e e-commerces, aplicativo mobile de PDV integrado via API REST).
+
+### 2.3. Retorno do Investimento
+
+Com o cenário escolhido (validação curta em Itapira e expansão em julho de 2027):
+
+| Indicador | Resultado |
+| :--- | :--- |
+| Investimento máximo necessário | **≈ R$ 1,12 milhão** (pior momento do caixa, em março de 2028) |
+| Primeiro mês com lucro | **Abril de 2028** |
+| Retorno do investimento | **Julho de 2029 — cerca de 2 anos e 10 meses** após o início do projeto |
+| Caixa acumulado em dezembro de 2030 | ≈ R$ 2,7 milhões |
+
+#### Cenários comparados
+
+Em todos os cenários Itapira chega a 1.100 clientes em dezembro de 2028 e a macrorregião soma 2.000 clientes em 24 meses; muda apenas quando a expansão começa.
+
+| Cenário | Início da macro | Investimento máximo | Primeiro mês com lucro | Retorno | Caixa em dez/2030 |
+| :--- | :---: | ---: | :---: | :---: | ---: |
+| A) Itapira primeiro, depois macro | jan/2029 | R$ 990 mil | jul/2028 | out/2030 (4,1 anos) | R$ 345 mil |
+| B) Um ano de Itapira, depois macro | jan/2028 | R$ 1,15 mi | ago/2028 | dez/2029 (3,2 anos) | R$ 1,9 mi |
+| **C) Macro logo após a Fase 2 (escolhido)** | **jul/2027** | **R$ 1,12 mi** | **abr/2028** | **jul/2029 (2,8 anos)** | **R$ 2,7 mi** |
+
+O cenário C exige cerca de R$ 130 mil a mais de investimento que o A, mas devolve o dinheiro 1 ano e 3 meses antes e gera quase 8 vezes mais caixa até 2030.
+
+> **Observações:**
+> * Os 11 mil estabelecimentos incluem MEIs, e parte deles não precisa de um ERP; 10% é uma meta ambiciosa para uma empresa nova. Com 5% (550 clientes), a mensalidade precisaria ser de R$ 153,00 só para cobrir os custos.
+> * O investimento máximo de ≈ R$ 1,12 milhão precisa de uma fonte definida (aporte dos sócios, investidor ou financiamento).
+> * O cálculo usa a alíquota de 13,13% o tempo todo; no início, com faturamento menor, o Simples cobra menos, então o resultado real tende a ser um pouco melhor.
+> * Cancelamentos de clientes não foram considerados; com eles, as metas de clientes sobem um pouco.
