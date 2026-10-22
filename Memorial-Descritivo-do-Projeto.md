@@ -10,7 +10,7 @@
   * Thomas Henrique Batista Quaresma
   * Thiago Felipe Godoy Ribeiro
   * Matheus Felipe Rodrigues de Avelar
-  * Matheus Henrique Silvestre
+  * Pedro Henrique Mangutche de Souza
   * Leonardo Vilela da Silva
 
 * **Objetivo do Sistema:** Desenvolver um ERP comercial e operacional robusto, escalável e de fácil manutenção, projetado inicialmente para atender operações internas e estruturado com arquitetura *Multi-Tenant* para viabilizar a expansão como software em nuvem (SaaS). O sistema centraliza controle de estoque, ponto de venda (PDV), orçamentos, financeiro e emissão de documentos fiscais.
