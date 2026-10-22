@@ -76,7 +76,7 @@ Para construir um ERP eficiente, escalável e alinhado com as necessidades reais
 
 ## 2. Área de Atuação
 
-A expansão do ERP acontece em duas etapas: primeiro a **microrregião** (Itapira), para validar o produto com clientes reais, e logo em seguida a **macrorregião**, que é quem traz o retorno do investimento. As metas abaixo foram calculadas a partir da [Viabilidade Econômica](Viabilidades-do-Projeto), que exige um faturamento de **R$ 103.464,29 por mês** para cobrir custos, margem de lucro e impostos.
+A expansão do ERP acontece em duas etapas: primeiro a **microrregião** (Itapira), para validar o produto com clientes reais, e logo em seguida a **macrorregião**, que é quem traz o retorno do investimento. As metas abaixo foram calculadas a partir da [Viabilidade Econômica](Viabilidades-do-Projeto), que exige um faturamento de **R$ 87.130,95 por mês** para cobrir custos, margem de lucro e impostos.
 
 ### Premissas das metas
 
@@ -84,9 +84,9 @@ A expansão do ERP acontece em duas etapas: primeiro a **microrregião** (Itapir
 | :--- | :--- | :--- |
 | Empresas em Itapira | ≈ 11.000 | Estimativa da equipe (inclui MEIs) |
 | Mensalidade por empresa | R$ 99,00 | Valor de referência para ERPs de pequenas empresas |
-| Custo fixo mensal | R$ 72.900,00 | Viabilidade Econômica (sem os notebooks) |
-| Investimento inicial | R$ 60.000,00 | Viabilidade Econômica (6 notebooks, mês 1) |
-| Imposto | 13,13% sobre o faturamento | Simples Nacional, Anexo III |
+| Custo fixo mensal | R$ 61.800,00 | Viabilidade Econômica (sem os notebooks) |
+| Investimento inicial | R$ 50.000,00 | Viabilidade Econômica (5 notebooks, mês 1) |
+| Imposto | 12,59% sobre o faturamento | Simples Nacional, Anexo III |
 | Início das vendas | Janeiro de 2027 | Após a Fase 1 do cronograma |
 
 ### 2.1. Microrregião — Itapira (validação)
@@ -104,14 +104,14 @@ A expansão do ERP acontece em duas etapas: primeiro a **microrregião** (Itapir
 | Ritmo de entrada | ≈ 46 clientes novos por mês, a partir de janeiro de 2027 |
 | Validação (1º semestre de 2027) | 275 clientes até junho de 2027 |
 | Faturamento com a meta atingida | 1.100 × R$ 99,00 = **R$ 108.900,00 por mês** |
-| Mínimo para cobrir a Viabilidade | 1.045 clientes (9,5%) |
+| Mínimo para cobrir a Viabilidade | 881 clientes (8,0%) |
 
 * **Estratégia de Implementação:**
   * **Abordagem Direta / Porta a Porta:** Visitas presenciais aos lojistas para apresentar o sistema.
   * **Implementação Assistida:** A própria equipe do projeto realiza o setup inicial, cadastro de produtos e treinamento presencial dos funcionários do cliente.
   * **Feedback Direto:** Ciclos curtos de feedback para ajustar bugs e usabilidade do sistema em tempo real.
 
-> Sozinha, a microrregião cobre o custo mensal, mas não devolve o investimento: com Itapira apenas, o retorno ficaria para julho de 2032. Por isso a macrorregião começa logo depois da validação, e Itapira continua crescendo em paralelo, já que ali o cliente custa menos (sem anúncio e sem comissão).
+> Sozinha, a microrregião cobre o custo mensal, mas não devolve o investimento: com Itapira apenas, o retorno ficaria para junho de 2030. Por isso a macrorregião começa logo depois da validação, e Itapira continua crescendo em paralelo, já que ali o cliente custa menos (sem anúncio e sem comissão).
 
 ### 2.2. Macrorregião — Expansão a partir de julho de 2027
 
@@ -142,7 +142,7 @@ A expansão do ERP acontece em duas etapas: primeiro a **microrregião** (Itapir
 | Custo de aquisição por cliente novo | R$ 250,00 por cliente |
 | Comissão dos contadores parceiros | 10% da mensalidade |
 
-  Só para pagar esses custos são necessários **361 clientes** na macrorregião.
+  Só para pagar esses custos são necessários **359 clientes** na macrorregião.
 
 * **Campanhas de Marketing:**
   * **Inbound Marketing / SEO:** Criação de conteúdos no blog do ERP focados em termos de busca de PMEs (ex: *"como controlar estoque de loja pequena"*, *"sistema PDV web"*).
@@ -160,10 +160,10 @@ Com o cenário escolhido (validação curta em Itapira e expansão em julho de 2
 
 | Indicador | Resultado |
 | :--- | :--- |
-| Investimento máximo necessário | **≈ R$ 1,12 milhão** (pior momento do caixa, em março de 2028) |
-| Primeiro mês com lucro | **Abril de 2028** |
-| Retorno do investimento | **Julho de 2029 — cerca de 2 anos e 10 meses** após o início do projeto |
-| Caixa acumulado em dezembro de 2030 | ≈ R$ 2,7 milhões |
+| Investimento máximo necessário | **≈ R$ 903 mil** (pior momento do caixa, em fevereiro de 2028) |
+| Primeiro mês com lucro | **Março de 2028** |
+| Retorno do investimento | **Abril de 2029 — cerca de 2 anos e 7 meses** após o início do projeto |
+| Caixa acumulado em dezembro de 2030 | ≈ R$ 3,2 milhões |
 
 #### Cenários comparados
 
@@ -171,14 +171,14 @@ Em todos os cenários Itapira chega a 1.100 clientes em dezembro de 2028 e a mac
 
 | Cenário | Início da macro | Investimento máximo | Primeiro mês com lucro | Retorno | Caixa em dez/2030 |
 | :--- | :---: | ---: | :---: | :---: | ---: |
-| A) Itapira primeiro, depois macro | jan/2029 | R$ 990 mil | jul/2028 | out/2030 (4,1 anos) | R$ 345 mil |
-| B) Um ano de Itapira, depois macro | jan/2028 | R$ 1,15 mi | ago/2028 | dez/2029 (3,2 anos) | R$ 1,9 mi |
-| **C) Macro logo após a Fase 2 (escolhido)** | **jul/2027** | **R$ 1,12 mi** | **abr/2028** | **jul/2029 (2,8 anos)** | **R$ 2,7 mi** |
+| A) Itapira primeiro, depois macro | jan/2029 | R$ 748 mil | abr/2028 | abr/2030 (3,6 anos) | R$ 967 mil |
+| B) Um ano de Itapira, depois macro | jan/2028 | R$ 887 mil | jul/2028 | ago/2029 (2,9 anos) | R$ 2,5 mi |
+| **C) Macro logo após a Fase 2 (escolhido)** | **jul/2027** | **R$ 903 mil** | **mar/2028** | **abr/2029 (2,6 anos)** | **R$ 3,2 mi** |
 
-O cenário C exige cerca de R$ 130 mil a mais de investimento que o A, mas devolve o dinheiro 1 ano e 3 meses antes e gera quase 8 vezes mais caixa até 2030.
+O cenário C exige cerca de R$ 155 mil a mais de investimento que o A, mas devolve o dinheiro 1 ano antes e gera mais de 3 vezes mais caixa até 2030.
 
 > **Observações:**
-> * Os 11 mil estabelecimentos incluem MEIs, e parte deles não precisa de um ERP; 10% é uma meta ambiciosa para uma empresa nova. Com 5% (550 clientes), a mensalidade precisaria ser de R$ 153,00 só para cobrir os custos.
-> * O investimento máximo de ≈ R$ 1,12 milhão precisa de uma fonte definida (aporte dos sócios, investidor ou financiamento).
-> * O cálculo usa a alíquota de 13,13% o tempo todo; no início, com faturamento menor, o Simples cobra menos, então o resultado real tende a ser um pouco melhor.
+> * Os 11 mil estabelecimentos incluem MEIs, e parte deles não precisa de um ERP; 10% é uma meta ambiciosa para uma empresa nova. Com 5% (550 clientes), a mensalidade precisaria ser de R$ 129,00 só para cobrir os custos.
+> * O investimento máximo de ≈ R$ 903 mil precisa de uma fonte definida (aporte dos sócios, investidor ou financiamento).
+> * O cálculo usa a alíquota de 12,59% o tempo todo; no início, com faturamento menor, o Simples cobra menos, então o resultado real tende a ser um pouco melhor.
 > * Cancelamentos de clientes não foram considerados; com eles, as metas de clientes sobem um pouco.

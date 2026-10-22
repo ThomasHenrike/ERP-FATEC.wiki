@@ -22,7 +22,7 @@
 | Tecnologia / Ferramenta | Papel no Projeto | Justificativa Técnica (Por que foi escolhida) |
 | :--- | :--- | :--- |
 | **PHP 8.3+** | Linguagem Principal | Tipagem estrita (*strict types*), alta performance com OPcache/JIT e suporte aos padrões mais recentes de segurança da linguagem. |
-| **Laravel 11.x / 12.x** | Framework Backend | Padrão MVC estruturado, ORM Eloquent robusto, proteção automática contra SQL Injection, CSRF e XSS, sistema de migrações versionadas e suporte a filas assíncronas. |
+| **Laravel 13** | Framework Backend | Padrão MVC estruturado, ORM Eloquent robusto, proteção automática contra SQL Injection, CSRF e XSS, sistema de migrações versionadas e suporte a filas assíncronas. |
 | **`nWidart/laravel-modules`** | Modularização | Implementa o padrão de **Monólito Modular**, permitindo alta coesão e baixo acoplamento entre domínios sem a complexidade e os custos de infraestrutura de microsserviços. |
 | **`wikimedia/composer-merge-plugin`** | Autoloading Modular | Gerencia e descobre automaticamente as dependências e o autoloading PSR-4 de cada módulo dentro do ecossistema global do Composer. |
 | **SQLite (Dev) / PostgreSQL / MySQL (Prod)** | Banco de Dados Relacional | Suporte a transações ACID, integridade referencial por chaves estrangeiras e isolamento eficiente de dados via chaves relacionais. |
