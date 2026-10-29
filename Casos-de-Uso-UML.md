@@ -156,6 +156,148 @@ O diagrama foi escrito em PlantUML, uma linguagem textual que permite gerar diag
 
 Para renderizar ou editar o diagrama, utilize o [PlantUML Online Server](https://www.plantuml.com/plantuml/uml/) e cole o código-fonte definido para o diagrama de casos de uso.
 
+Codigo fonte:
+`@startuml
+left to right direction
+skinparam packageStyle rectangle
+skinparam shadowing false
+
+actor "Usuário não autenticado" as Visitante
+actor "Operador de Caixa" as Operador
+actor "Gerente" as Gerente
+actor "Administrador" as Admin
+
+rectangle "ERP-FATEC" {
+
+    package "Autenticação e Usuários" {
+        usecase "Realizar cadastro" as UC_Cadastro
+        usecase "Realizar login" as UC_Login
+        usecase "Realizar logout" as UC_Logout
+        usecase "Recuperar senha" as UC_Senha
+        usecase "Aprovar cadastro de usuário" as UC_Aprovar
+        usecase "Gerenciar usuários e permissões" as UC_Usuarios
+    }
+
+    package "Cadastros" {
+        usecase "Gerenciar clientes" as UC_Clientes
+        usecase "Gerenciar fornecedores" as UC_Fornecedores
+        usecase "Gerenciar produtos" as UC_Produtos
+        usecase "Gerenciar categorias" as UC_Categorias
+    }
+
+    package "Estoque" {
+        usecase "Consultar estoque" as UC_ConsultarEstoque
+        usecase "Registrar entrada de produtos" as UC_Entrada
+        usecase "Registrar saída de produtos" as UC_Saida
+        usecase "Consultar histórico de movimentações" as UC_Historico
+        usecase "Consultar alertas de estoque baixo" as UC_Alertas
+    }
+
+    package "Vendas e PDV" {
+        usecase "Realizar venda no PDV" as UC_Venda
+        usecase "Selecionar produtos" as UC_Selecionar
+        usecase "Identificar cliente" as UC_Identificar
+        usecase "Calcular subtotal, descontos e total" as UC_Calcular
+        usecase "Registrar pagamento" as UC_Pagamento
+        usecase "Consultar vendas realizadas" as UC_ConsultarVendas
+        usecase "Cancelar venda" as UC_Cancelar
+    }
+
+    package "Compras" {
+        usecase "Registrar compra" as UC_Compra
+        usecase "Selecionar fornecedor" as UC_SelecionarFornecedor
+        usecase "Adicionar produtos à compra" as UC_AdicionarCompra
+        usecase "Calcular total da compra" as UC_TotalCompra
+        usecase "Consultar compras realizadas" as UC_ConsultarCompras
+    }
+
+    package "Financeiro" {
+        usecase "Gerenciar contas a pagar" as UC_Pagar
+        usecase "Gerenciar contas a receber" as UC_Receber
+        usecase "Registrar pagamento de conta" as UC_Quitar
+        usecase "Consultar pendências financeiras" as UC_Pendencias
+        usecase "Consultar histórico financeiro" as UC_HistoricoFinanceiro
+    }
+
+    package "Dashboard e Relatórios" {
+        usecase "Consultar dashboard" as UC_Dashboard
+        usecase "Consultar relatórios de vendas" as UC_RelVendas
+        usecase "Consultar relatórios de compras" as UC_RelCompras
+        usecase "Consultar relatórios de estoque" as UC_RelEstoque
+        usecase "Consultar relatórios financeiros" as UC_RelFinanceiro
+        usecase "Exportar relatórios em PDF" as UC_PDF
+    }
+
+    package "Fiscal e Configurações" {
+        usecase "Emitir documentos fiscais" as UC_Fiscal
+        usecase "Configurar dados da empresa" as UC_Config
+    }
+
+    ' Relações entre casos de uso
+    UC_Venda ..> UC_Selecionar : <<include>>
+    UC_Venda ..> UC_Calcular : <<include>>
+    UC_Venda ..> UC_Pagamento : <<include>>
+    UC_Identificar ..> UC_Venda : <<extend>>
+
+    UC_Compra ..> UC_SelecionarFornecedor : <<include>>
+    UC_Compra ..> UC_AdicionarCompra : <<include>>
+    UC_Compra ..> UC_TotalCompra : <<include>>
+
+    UC_Entrada ..> UC_Historico : <<include>>
+    UC_Saida ..> UC_Historico : <<include>>
+
+    UC_RelVendas ..> UC_PDF : <<extend>>
+    UC_RelCompras ..> UC_PDF : <<extend>>
+    UC_RelEstoque ..> UC_PDF : <<extend>>
+    UC_RelFinanceiro ..> UC_PDF : <<extend>>
+}
+
+' Acesso público
+Visitante --> UC_Cadastro
+Visitante --> UC_Login
+Visitante --> UC_Senha
+
+' Operador
+Operador --> UC_Login
+Operador --> UC_Logout
+Operador --> UC_Senha
+Operador --> UC_Clientes
+Operador --> UC_ConsultarEstoque
+Operador --> UC_Venda
+Operador --> UC_ConsultarVendas
+Operador --> UC_Dashboard
+
+' Gerente herda as permissões do operador
+Gerente --|> Operador
+Gerente --> UC_Fornecedores
+Gerente --> UC_Produtos
+Gerente --> UC_Categorias
+Gerente --> UC_Entrada
+Gerente --> UC_Saida
+Gerente --> UC_Historico
+Gerente --> UC_Alertas
+Gerente --> UC_Cancelar
+Gerente --> UC_Compra
+Gerente --> UC_ConsultarCompras
+Gerente --> UC_Pagar
+Gerente --> UC_Receber
+Gerente --> UC_Quitar
+Gerente --> UC_Pendencias
+Gerente --> UC_HistoricoFinanceiro
+Gerente --> UC_RelVendas
+Gerente --> UC_RelCompras
+Gerente --> UC_RelEstoque
+Gerente --> UC_RelFinanceiro
+Gerente --> UC_Fiscal
+
+' Administrador herda as permissões do gerente
+Admin --|> Gerente
+Admin --> UC_Aprovar
+Admin --> UC_Usuarios
+Admin --> UC_Config
+
+@enduml`
+
 ## 6. Observações e limitações
 
 O diagrama é um **modelo de referência das funcionalidades do ERP-FATEC**, elaborado com base na documentação e no backlog consultados. Ele não deve ser interpretado automaticamente como uma descrição exata de tudo o que já está implementado.
