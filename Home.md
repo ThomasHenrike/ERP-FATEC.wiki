@@ -1,31 +1,28 @@
 
-# MERP
+# MERP — Projeto Integrador
 
-Sistema de gestão empresarial desenvolvido para centralizar operações de vendas, estoque, compras, cadastros e controle financeiro.
+Documentação do projeto MERP.
 
-## 📚 Documentação do projeto
+## 📋 Projeto
+- [Introdução do Projeto](Introdução-do-Projeto)
+- [Memorial Descritivo do Projeto](Memorial-Descritivo-do-Projeto)
+- [Perfil do Cliente](Perfil-do-Cliente)
+- [Entrevistas](Entrevistas)
+- [Viabilidades do Projeto](Viabilidades-do-Projeto)
 
-### 📌 Visão geral
-- [Visão geral do sistema](Visao-Geral)
-- [Especificação de requisitos e backlog](Especificacao-de-Requisitos-Backlog)
+## 🔎 Pesquisa
+- [Pesquisa de Percepção Externa](Pesquisa-de-Percepção-Externa)
+- [Revisão Sistemática de Literatura](Revisão-Sistemática-de-Literatura)
+- [Resumo dos Artigos Lidos](Resumo-dos-Artigos-Lidos)
+- [Snowballing](Snowballing)
 
-### ⚙️ Modelagem do sistema
-- [Diagrama UML de casos de uso](Diagrama-de-Casos-de-Uso)
-- [Requisitos funcionais](Requisitos-Funcionais)
-- [Regras de negócio](Regras-de-Negocio)
+## 🧩 Modelagem e Sistema
+- [Especificação de Requisitos (Backlog)](Especificação-de-Requisitos-(Backlog))
+- [Casos de Uso UML](Casos-de-Uso-UML)
+- [DER](DER)
+- [Telas do Sistema](Telas-do-Sistema)
+- [Identidade Visual](Identidade-Visual)
 
-### 📦 Módulos do ERP
-- [Cadastros](Modulo-de-Cadastros)
-- [Controle de estoque](Modulo-de-Estoque)
-- [Vendas e PDV](Modulo-de-Vendas)
-- [Compras](Modulo-de-Compras)
-- [Financeiro](Modulo-Financeiro)
-- [Relatórios e dashboard](Relatorios-e-Dashboard)
-
-### 👥 Administração
-- [Papéis e permissões de usuários](Papeis-e-Permissoes)
-- [Configuração da empresa](Configuracao-da-Empresa)
-
----
-
-> **MERP** — documentação técnica e funcional do projeto.
+## 💾 Banco de Dados
+- [Stored Procedures](Stored-Procedures)
+- [Views](Views)
