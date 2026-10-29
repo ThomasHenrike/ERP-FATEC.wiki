@@ -157,7 +157,8 @@ O diagrama foi escrito em PlantUML, uma linguagem textual que permite gerar diag
 Para renderizar ou editar o diagrama, utilize o [PlantUML Online Server](https://www.plantuml.com/plantuml/uml/) e cole o código-fonte definido para o diagrama de casos de uso.
 
 Codigo fonte:
-`@startuml
+```plantuml
+@startuml
 left to right direction
 skinparam packageStyle rectangle
 skinparam shadowing false
@@ -296,8 +297,8 @@ Admin --> UC_Aprovar
 Admin --> UC_Usuarios
 Admin --> UC_Config
 
-@enduml`
-
+@enduml
+```
 ## 6. Observações e limitações
 
 O diagrama é um **modelo de referência das funcionalidades do ERP-FATEC**, elaborado com base na documentação e no backlog consultados. Ele não deve ser interpretado automaticamente como uma descrição exata de tudo o que já está implementado.
