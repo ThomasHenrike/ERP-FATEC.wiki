@@ -94,23 +94,10 @@ O sistema tem como objetivo centralizar e automatizar os fluxos essenciais de ne
 - Atualizar estoque automaticamente
 - Consultar compras
 
-### F. Financeiro
-- Registrar conta a pagar
-- Registrar conta a receber
-- Marcar conta como paga
-- Visualizar contas pendentes
-- Histórico financeiro
-
-### G. Dashboard
+### F. Dashboard
 - Total de vendas
 - Total de compras
 - Valor em estoque
 - Contas a pagar
 - Contas a receber
 - Produtos com estoque baixo
-
-### H. Relatórios
-- Relatório de vendas
-- Relatório de compras
-- Relatório de estoque
-- Relatório financeiro
