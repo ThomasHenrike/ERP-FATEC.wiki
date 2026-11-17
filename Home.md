@@ -26,3 +26,4 @@ Documentação do projeto MERP.
 ## 💾 Banco de Dados
 - [Stored Procedures](Stored-Procedures)
 - [Views](Views)
+- [Functions e Triggers](Functions-e-Triggers)
