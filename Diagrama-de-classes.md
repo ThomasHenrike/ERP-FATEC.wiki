@@ -6,15 +6,15 @@ Para facilitar a leitura, o diagrama foi dividido por módulo. As classes que ap
 
 ### Diagrama 1 – Core e Cadastros
 
-![Diagrama de classes: Core e Cadastros](wiki/imagens/assets/diagrama-core-e-cadastros.png)
+![Diagrama de classes: Core e Cadastros](imagens/assets/diagrama-core-e-cadastros.png)
 
 ### Diagrama 2 – Estoque
 
-![Diagrama de classes: Estoque](wiki/imagens/assets/diagrama-estoque.png)
+![Diagrama de classes: Estoque](imagens/assets/diagrama-estoque.png)
 
 ### Diagrama 3 – Vendas
 
-![Diagrama de classes: Vendas](wiki/imagens/assets/diagrama-vendas.png)
+![Diagrama de classes: Vendas](imagens/assets/diagrama-vendas.png)
 
 ## Classes identificadas
 
