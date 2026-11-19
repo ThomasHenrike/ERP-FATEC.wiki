@@ -1,4 +1,4 @@
-# ESII – Modelagem de Classes – MERP
+# Modelagem de Classes – MERP
 
 ## Diagramas de classes
 
