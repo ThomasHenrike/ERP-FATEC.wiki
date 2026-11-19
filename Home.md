@@ -20,6 +20,7 @@ Documentação do projeto MERP.
 - [Especificação de Requisitos (Backlog)](Especificação-de-Requisitos-(Backlog))
 - [Casos de Uso UML](Casos-de-Uso-UML)
 - [DER](DER)
+- [Diagrama de classes](Diagrama-de-classes)
 - [Telas do Sistema](Telas-do-Sistema)
 - [Identidade Visual](Identidade-Visual)
 
